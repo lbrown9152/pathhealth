@@ -1,3 +1,2 @@
-# PathHealth Project
-Backend: FastAPI
-Frontend: React
+# PathHealth Frontend
+Run with: `npm install && npm start`
