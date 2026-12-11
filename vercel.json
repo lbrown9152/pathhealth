@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo Static demo",
+  "buildCommand": "mkdir -p dist && cp index.html portal.html dist/",
+  "outputDirectory": "dist"
+}
